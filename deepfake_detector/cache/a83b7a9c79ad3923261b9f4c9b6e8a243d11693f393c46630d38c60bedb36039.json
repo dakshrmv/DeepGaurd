@@ -1,0 +1,14 @@
+{
+  "file_id": "a7e7142d-5c5d-4076-9f56-7d4ee63e1c56",
+  "filename": "anime-moon-landscape.jpg",
+  "is_deepfake": false,
+  "confidence": 0.4702097773551941,
+  "threat_level": "MEDIUM",
+  "prediction_label": "AUTHENTIC",
+  "heatmap_url": "/static/frames/a7e7142d-5c5d-4076-9f56-7d4ee63e1c56_heatmap.jpg",
+  "metadata": {
+    "resolution": "4032x2688",
+    "type": "Image"
+  },
+  "analysis_timestamp": "2026-07-03T09:18:00.678215"
+}
